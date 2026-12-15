@@ -52,3 +52,13 @@ Setelah deploy pertama, setiap push ke branch yang terhubung akan memicu deploym
 
 ## Catatan pelafalan
 Audio menggunakan suara Arab yang tersedia di browser/perangkat. Ketersediaan dan kualitas suara `ar-SA` bergantung pada sistem operasi dan browser. Musik latar dibuat secara sintetis di browser dan tidak memerlukan file musik eksternal.
+
+
+## Fitur versi Kelas 3 MI
+- Halaman registrasi nama siswa sebelum masuk.
+- Musik instrumental dimulai setelah siswa menekan tombol mulai (mengikuti aturan autoplay browser).
+- Ilustrasi maskot buah 3D dengan animasi gerak mengambang.
+- Laporan hasil belajar berisi nama, nilai, jumlah jawaban benar, total latihan, bintang, dan rincian aktivitas.
+- Hasil dapat dicetak atau disimpan sebagai PDF melalui dialog cetak browser.
+
+Pastikan `index.html`, `README.md`, dan `fruit-mascots-3d.png` berada dalam folder root repository GitHub.
